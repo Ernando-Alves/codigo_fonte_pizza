@@ -1,0 +1,2 @@
+Vamos construir uma aplicação simples baseada em 3 camadas: backend, frontend e banco de dados. Para o nosso projeto vamos utilizar Python para backend, HTML e CSS para frontend e MySQL para banco de dados (vamos trabalhar com banco local por enquanto).
+Com base nessas informações iniciais, acredita que podemos contruir uma aplicação para uma pizzaria? De início vamos criar as funcionalidades de cadastro de pizza, exibir pizzas cadastradas e excluir pizzas do cadastro. Acha que é uma boa abordagem?

@@ -1,0 +1,8 @@
+Ambiente virtual:
+python -m venv .venv
+
+Ativar ambiente:
+.venv\Scripts\activate
+
+Ativar a aplicação:
+python -m backend.app
